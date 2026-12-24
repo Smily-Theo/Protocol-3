@@ -1,5 +1,7 @@
 # PATHWISE — Preference-Aware Accessible Walking Navigation
 
+**▶️ Live demo:** https://protocol-3-2.onrender.com/
+
 A runnable hackathon prototype for the Code Variant Protocol 03 challenge. It demonstrates preference-based route ranking, an illustrative campus graph, route comparison, step-free filtering and community path-condition reports.
 
 ## Run locally
